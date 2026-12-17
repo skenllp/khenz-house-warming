@@ -229,11 +229,23 @@ input, textarea { font-family: inherit; }
   animation: fade-up 0.9s var(--ease) 0.65s forwards;
 }
 .opening-hint {
-  font-size: clamp(0.6rem, 2.5vw, 0.7rem); letter-spacing: 0.26em; text-transform: uppercase;
-  color: rgba(251,246,236,0.78); margin: 0; opacity: 0;
+  display: inline-block;
+  font-size: clamp(0.7rem, 2.6vw, 0.8rem);
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+  background: rgba(20, 32, 27, 0.78);
+  border: 1px solid rgba(228, 199, 122, 0.7);
+  border-radius: 999px;
+  padding: 10px 22px;
+  margin: 6px 0 0;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(8px);
+  opacity: 0;
   animation: fade-up 0.9s var(--ease) 1.1s forwards, hint-pulse 2s ease-in-out 2s infinite;
 }
-@keyframes hint-pulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+@keyframes hint-pulse { 0%, 100% { opacity: 0.82; } 50% { opacity: 1; } }
 
 /* =====================================================
    Audio toggle (lives inside the nav bar)
